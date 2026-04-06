@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+.btn {
+  margin: 15px;
+  padding: 15px 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+/* 1. Scale Effect */
+.scale {
+  background: #3498db;
+}
+.scale:hover {
+  transform: scale(1.2);
+}
+
+/* 2. Glow Effect */
+.glow {
+  background: #2ecc71;
+}
+.glow:hover {
+  box-shadow: 0 0 20px #2ecc71;
+}
+
+/* 3. Slide Fill */
+.slide {
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  border: 2px solid #f39c12;
+  color: #f39c12;
+}
+.slide::before {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 100%;
+  background: #f39c12;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  transition: 0.4s;
+}
+.slide:hover::before {
+  width: 100%;
+}
+.slide:hover {
+  color: black;
+}
+
+/* 4. Ripple Effect */
+.ripple {
+  background: #e74c3c;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 5. Neon Effect */
+.neon {
+  background: transparent;
+  color: #0ff;
+  border: 2px solid #0ff;
+}
+.neon:hover {
+  box-shadow: 0 0 10px #0ff, 0 0 40px #0ff;
+}
